@@ -1,0 +1,42 @@
+# Minecraft Server Files to Ignore
+*.log
+logs/
+crash-reports/
+world/playerdata/
+world/stats/
+world/advancements/
+banned-ips.json
+banned-players.json
+ops.json
+whitelist.json
+usercache.json
+usernamecache.json
+
+# Database files (keep structure, ignore data)
+*.db-journal
+*.db-wal
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Build artifacts
+target/
+*.jar.original
+dependency-reduced-pom.xml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

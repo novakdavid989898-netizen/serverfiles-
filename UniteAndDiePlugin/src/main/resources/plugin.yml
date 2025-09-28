@@ -1,0 +1,70 @@
+name: UniteAndDie
+version: 1.0
+main: com.yourname.yourplugin.UniteAndDie
+api-version: 1.20 # Set this to your server's major version, e.g., 1.16, 1.20
+authors: [YourName]
+description: Broadcasts a message every two minutes.
+
+commands:
+  dinero:
+    description: Manages player currency (Dinero).
+    usage: /<command> [subcommand] [args]
+    aliases: [money, cash, coins]
+  spawnmerchant:
+    description: Spawns a Dinero merchant at your location.
+    usage: /<command> <type>
+  market:
+    description: View current market prices and trends.
+    usage: /<command> [prices|trends|help|update]
+    aliases: [prices, economy]
+  job:
+    description: Job system - take jobs, deliver items, earn steady Dinero.
+    usage: /<command> [list|take|quit|status|help]
+    aliases: [jobs, work]
+  spawnjob:
+    description: Spawn a job master NPC for players to work for.
+    usage: /<command> <jobtype>
+  bank:
+    description: Interact with your bank account.
+    usage: /<command> [balance|deposit|withdraw]
+    aliases: [banking]
+  spawnbanker:
+    description: Spawns a Banker NPC at your location.
+    usage: /<command>
+  removemerchants:
+    description: Removes all Dinero merchants from the server.
+    usage: /<command>
+  jobreset:
+    description: Reset job delivery timers and quit cooldowns for players.
+    usage: /<command> [all|<player>|quit <player|all>]
+  playerid:
+    description: Manage your 9-character Player ID for web dashboard access.
+    usage: /<command> [show|lookup <ID>|generate|help]
+    aliases: [pid, webid]
+  city:
+    description: Inter-city trading system - manage cities and citizenship.
+    usage: /<command> [create|setwarehouse|addexport|addimport|info|list|join|leave]
+    aliases: [cities, town]
+  trade:
+    description: Inter-city trade orders and deliveries.
+    usage: /<command> [orders|collect|cities|help]
+    aliases: [trading, orders]
+  spawntrader:
+    description: Spawns a Trade Commissioner NPC for a city.
+    usage: /<command> <cityname>
+  buy:
+    description: Purchase items from Premium/High-Level merchants using commands.
+    usage: /<command> <item>
+  sell:
+    description: Sell items to Premium/High-Level merchants using commands.
+    usage: /<command> <item> [quantity]
+  confirm:
+    description: Confirm a pending merchant trade transaction.
+    usage: /<command>
+  merchant:
+    description: View available trades from nearby Premium/High-Level merchants.
+    usage: /<command> help
+  citytrade:
+    description: Command-based inter-city trading system.
+    usage: /<command> [help|cities|browse|buy|sell|order|orders|collect|cancel]
+    aliases: [ct, intercity]
